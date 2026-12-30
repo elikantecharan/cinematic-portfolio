@@ -57,4 +57,4 @@ cinematic-portfolio/
 
 **Elikante Charan**
 - GitHub: [@elikantecharan](https://github.com/elikantecharan)
-- Email: [charanelikante@gmail.com](mailto:charanelikante@gmail.com)
+- Email: [elikantecharan@gmail.com](mailto:elikantecharan@gmail.com)
