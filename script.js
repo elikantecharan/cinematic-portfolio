@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const copyEmailBtn = document.getElementById('copy-email-btn');
     if (copyEmailBtn) {
         copyEmailBtn.addEventListener('click', () => {
-            const email = 'charanelikante@gmail.com';
+            const email = 'elikantecharan@gmail.com';
             navigator.clipboard.writeText(email).then(() => {
                 const originalText = copyEmailBtn.innerHTML;
                 copyEmailBtn.innerHTML = `<i class="fa-solid fa-check glow-cyan"></i> COPIED TO CLIPBOARD!`;
