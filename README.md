@@ -5,6 +5,9 @@ A dark, cinematic developer portfolio website (`CHARAN.STUDIO`) for **Elikante C
 - **Live Website:** [https://elikantecharan.github.io/cinematic-portfolio/](https://elikantecharan.github.io/cinematic-portfolio/)
 - **Standard Portfolio:** [https://elikantecharan.github.io/portfolio/](https://elikantecharan.github.io/portfolio/)
 
+
+![Cinematic Portfolio Screenshot](docs/screenshot.png)
+
 ---
 
 ## Sections & Features
