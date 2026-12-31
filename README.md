@@ -13,7 +13,7 @@ A dark, cinematic developer portfolio website (`CHARAN.STUDIO`) for **Elikante C
 ## Sections & Features
 
 - **Hero & Visual Effects:** Ambient cursor spotlight, interactive particle canvas, film-grain overlay, audio toggle button, and quick stats strip.
-- **01 About (`The Director's Cut`):** Profile overview highlighting full-stack development, AI/ML engineering, and B.Tech CSE background at JBIET.
+- **01 About (`The Director's Cut`):** Profile overview highlighting AI/ML engineering, Python & web development, and B.Tech in AI & ML background at JBIET.
 - **02 Featured Projects:** Project cards with direct repository and live demo links for:
   - Weather Forecasting Using LSTM
   - AI-Driven Candidate Ranking System
